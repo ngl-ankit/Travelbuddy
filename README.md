@@ -135,4 +135,4 @@ ISC
 
 ## Author
 
-Built with ❤️ using React and TypeScript
+Built with luv

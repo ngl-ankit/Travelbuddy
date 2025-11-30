@@ -1,0 +1,1 @@
+// Stack Auth disabled - no routes needed

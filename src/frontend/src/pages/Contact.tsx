@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Helmet } from 'react-helmet';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
@@ -33,10 +32,6 @@ export default function Contact() {
 
   return (
     <div className="min-h-screen bg-[#0F0F1F] text-white">
-      <Helmet>
-        <title>Contact Us - Travel Buddy</title>
-        <meta name="description" content="Get in touch with Travel Buddy. We're here to help with your travel questions and booking needs. 24/7 support available." />
-      </Helmet>
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-black/20 backdrop-blur-xl border-b border-gray-800/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

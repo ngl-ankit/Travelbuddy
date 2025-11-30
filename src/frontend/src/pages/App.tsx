@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Helmet } from 'react-helmet';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Card, CardContent } from '@/components/ui/card';
@@ -110,10 +109,6 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-[#0F0F1F] text-white overflow-x-hidden">
-      <Helmet>
-        <title>Travel Buddy - Discover Your Next Adventure</title>
-        <meta name="description" content="Explore breathtaking destinations worldwide. Book your dream vacation with Travel Buddy - featuring curated travel experiences, expert guides, and seamless booking." />
-      </Helmet>
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-black/20 backdrop-blur-xl border-b border-gray-800/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Helmet } from 'react-helmet';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Globe, Target, Heart, Shield, Sparkles, Compass, X, Menu } from 'lucide-react';
@@ -11,10 +10,6 @@ export default function About() {
 
   return (
     <div className="min-h-screen bg-[#0F0F1F] text-white">
-      <Helmet>
-        <title>About Us - Travel Buddy</title>
-        <meta name="description" content="Learn about Travel Buddy's mission to make travel accessible and unforgettable. Discover our story, values, and commitment to exceptional service." />
-      </Helmet>
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-black/20 backdrop-blur-xl border-b border-gray-800/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
